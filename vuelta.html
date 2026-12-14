@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Volviendo a Fabricanal…</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main>
+  <header><div class="marca">Fabri<span>canal</span></div></header>
+  <p id="mensaje">Volviendo a Fabricanal…</p>
+</main>
+<script>
+  // Google vuelve acá; reenviamos el resultado a la app, que valida el "state".
+  (function () {
+    var APP = "https://fabricanal.187-127-44-147.sslip.io/vuelta";
+    var consulta = window.location.search;
+    if (!/[?&]state=/.test(consulta)) {
+      document.getElementById("mensaje").textContent = "Falta información de Google. Volvé a intentar desde Fabricanal.";
+      return;
+    }
+    window.location.replace(APP + consulta);
+  })();
+</script>
+</body>
+</html>
