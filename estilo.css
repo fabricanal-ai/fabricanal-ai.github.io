@@ -1,0 +1,14 @@
+:root { --tinta: #1d1d1f; --suave: #5f6368; --acento: #c0392b; --fondo: #fbfaf8; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--tinta); background: var(--fondo); }
+main { max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; }
+header { display: flex; align-items: center; gap: 12px; margin-bottom: 32px; }
+.marca { font-weight: 800; font-size: 22px; letter-spacing: -0.02em; }
+.marca span { color: var(--acento); }
+h1 { font-size: 32px; line-height: 1.2; letter-spacing: -0.02em; margin: 0 0 16px; }
+h2 { font-size: 20px; margin: 32px 0 8px; }
+p, li { color: var(--tinta); }
+.nota { color: var(--suave); font-size: 15px; }
+a { color: var(--acento); }
+nav { margin-top: 48px; padding-top: 16px; border-top: 1px solid #e5e2dd; font-size: 15px; display: flex; gap: 20px; flex-wrap: wrap; }
+.en { margin-top: 48px; padding-top: 24px; border-top: 1px dashed #d8d4ce; }
